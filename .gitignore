@@ -1,0 +1,9 @@
+data/raw/**
+data/processed/train/**
+data/processed/validation/**
+data/processed/test/**
+data/processed/reserve/**
+!data/**/
+!data/**/.gitkeep
+__pycache__/
+.venv/
